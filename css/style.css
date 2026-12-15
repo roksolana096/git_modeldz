@@ -19,7 +19,19 @@ body{
     left: 50%;
     transform: translate(-50%, -50%);
     text-align: center;
-    color: rgb(255, 255, 255);
+    color: rgb(141, 41, 41);
     width: 100%;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
-      
+      .nav-pills .nav-link.active {
+    background-color: #dc3545 !important;
+    color: white !important;
+}
+.nav-pills .nav-link {
+    color: black;
+}
+
+.nav-pills .nav-link.active {
+    background-color: red;
+    color: white;
+} зміни сам
